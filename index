@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maps and Memory</title>
+
+  <!-- Use your public GitHub Pages URL in og:url. -->
+  <meta property="og:title" content="Historical city maps">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://simo744.github.io/annotation-lab/">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/71/Plan_de_Turgot_detail.jpg">
+  <meta property="og:image:alt" content="Detail from the 1739 Turgot map of Paris">
+  <meta property="og:description" content="A short guide to reading historical city maps.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Historical city maps",
+    "author": {
+      "@type": "Person",
+      "name": "Jane Doe"
+    },
+    "description": "A short guide to reading historical city maps."
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Maps and Memory</h1>
+    <p>By Mira Laurent</p>
+    <p>A short guide to reading historical city maps.</p>
+    <p>This book and its author are fictional.</p>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Plan_de_Turgot_detail.jpg"
+           alt="Detail from the 1739 Turgot map of Paris" width="480"
+           style="max-width: 100%; height: auto">
+      <figcaption>
+        Detail from <a href="https://commons.wikimedia.org/wiki/File:Plan_de_Turgot_detail.jpg">the Turgot map of Paris</a>,
+        drawn by Louis Bretez, 1739. Public domain.
+      </figcaption>
+    </figure>
+  </main>
+</body>
+</html>
